@@ -208,3 +208,10 @@ Wait for consent; never auto-create ADRs. Group related decisions (stacks, authe
 
 ## Code Standards
 See `.specify/memory/constitution.md` for code quality, testing, performance, security, and architecture principles.
+
+## Active Technologies
+- Python 3.7+ (to support type hints) + Python standard library only (sys, typing, json) (001-todo-app-planning)
+- In-memory dictionary-based storage (as required by spec) (001-todo-app-planning)
+
+## Recent Changes
+- 001-todo-app-planning: Added Python 3.7+ (to support type hints) + Python standard library only (sys, typing, json)

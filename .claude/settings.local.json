@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python test_todo_app.py:*)",
+      "Bash(python todo_app.py:*)",
+      "Bash(python:*)",
+      "Bash(git fetch:*)",
+      "Bash(dir:*)",
+      "Bash(powershell Get-ChildItem:*)",
+      "Bash(.specify/scripts/bash/setup-plan.sh --json)",
+      "Bash(git checkout:*)",
+      "Bash(copy:*)",
+      "Bash(powershell Copy-Item:*)",
+      "Bash(.specify/scripts/bash/update-agent-context.sh claude:*)",
+      "Bash(.specify/scripts/bash/create-adr.sh:*)",
+      "Bash(.specify/scripts/bash/check-prerequisites.sh --json)",
+      "Bash(.specify/scripts/bash/check-prerequisites.sh:*)",
+      "Bash(powershell Test-Path:*)",
+      "Bash(powershell:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
